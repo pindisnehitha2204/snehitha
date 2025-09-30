@@ -1,0 +1,22 @@
+P.krishna sai snehitha
+ Rajahmundry | 8328677806 | Pindisnehitha2204@gmail.com | snehitha-snehitha-88b93237b
+ Career Objective
+ • B.Tech student in Computer Science and Engineering with a strong foundation in programming,
+ problem-solving, and core computer science concepts. Passionate about exploring areas such as Artificial
+ Intelligence, Machine Learning, and software development. Enthusiastic about continuous learning, teamwork,
+ and applying technical skills to develop innovative solutions for real-world challenges.
+ Education
+ • SRM University, AP
+ Bachelor of Technology (B.Tech), Computer Science and Engineering
+ Andhra Pradesh
+ Expected Graduation: 2029– Relevant Coursework: Introduction to Programming, Data Structures (in progress), Basics of
+ Computer Architecture
+ Skills
+ • Programming Languages: C (Foundational), Python (Basic), Java (Learning)
+ • Developer Tools: VS Code, Git & GitHub (Basic)
+ • Soft Skills: Problem-Solving, Team Collaboration, Communication, Quick Learner, Time Management
+ Projects
+ • Simple Calculator App: A desktop or web-based calculator to practice fundamental programming logic
+ and user interface design.
+ • Text-Based Adventure Game: A console application to apply concepts of conditional statements, loops,
+ and basic data structures in Python or C
